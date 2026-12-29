@@ -1,20 +1,5 @@
-# Automation
+# Test automation roadmap
 
-Test automation practice with Python.
+**Status: Planned.**
 
-### Stack
-- **API:** pytest + requests
-- **UI:** pytest + Playwright (Page Object Model)
-- **CI:** GitHub Actions (in progress) / Azure Pipelines
-
-### Structure
-- `tests/api/` — API autotests against public REST API
-- `tests/ui/` — UI autotests (Playwright + POM)
-- `pages/` — Page Objects
-
-### How to run locally
-```bash
-python -m venv venv
-source venv/bin/activate          # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-pytest -v
+Target stack: Python, Pytest, Requests, Playwright and GitHub Actions. No executable automated test suite or test pipeline is claimed.

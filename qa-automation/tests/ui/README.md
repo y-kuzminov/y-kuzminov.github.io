@@ -1,14 +1,3 @@
-# UI Autotests
+# UI automation
 
-pytest + Playwright with Page Object Model against saucedemo.com.
-
-**Covered:**
-- Successful login
-- Locked-out user error
-- Add product to cart
-
-**Run:**
-```bash
-pip install -r ../../requirements.txt
-playwright install
-pytest tests/ui -v
+**Status: Planned.** Test code and run instructions will be added after implementation.

@@ -1,24 +1,17 @@
-# API Testing — Hillel Auto
+# Hillel Auto — REST API Testing
 
-End-to-end API test flow for a car management application.
+**Status:** Coursework · 2024
 
-### Covered scenario
-1. Sign up (unique user every run)
-2. Edit user profile (name + last name)
-3. Change distance units to miles
-4. Add a car
-5. Update car mileage
-6. Add fuel expense
-7. Delete car
-8. Delete user
+A Postman collection created during the Hillel QA Manual course.
 
-### Technical details
-- All requests have assertions (status code + response body)
-- Pre-request scripts generate unique email and names
-- Collection is designed to be run via Collection Runner / Newman
-- Base URL: `https://qauto.forstudy.space/api`
+## Scope
+- Eight requests using POST, PUT and DELETE
+- User registration, profile and settings updates
+- Vehicle and fuel expense workflows
+- Environment variables, generated test data and response assertions
+- Data transfer between requests
 
-### How to run
-1. Import the collection into Postman
-2. Set environment variable `Base_URL` if needed
-3. Run the collection — a new user is created automatically each time
+Historical coursework; collection execution has not been re-verified. No GET coverage or Newman report is claimed.
+
+## Files
+- [Postman collection](./03-api-postman.json)

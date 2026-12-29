@@ -1,33 +1,20 @@
-# Mobile Idle Game — Manual Testing
+# Mobile Idle Game — Manual QA
 
-Test assignment for a mobile idle / city-builder game (details anonymized).
+**Status:** Recruitment assignment
 
-### What was done
-- GDD review (ambiguities + recommendations)
-- Checklist (20 items)
-- 20 test cases (positive, negative, boundary)
-- 6 bug reports
-- Core game loop analysis
-- Testing approach based on STLC
+An anonymized mobile game QA test assignment adapted for my portfolio.
 
-### Project structure
-| File | Description |
-|------|-------------|
-| [01-gdd-review.md](./01-gdd-review.md) | Review of Game Design Document — 10 ambiguities found |
-| [02-checklist.md](./02-checklist.md) | Structured checklist (20 checks) |
-| [03-test-cases.md](./03-test-cases.md) | Test cases with steps and expected results |
-| [04-bug-reports.md](./04-bug-reports.md) | 6 bug reports with full structure |
+## Scope
+- GDD review: 10 requirement ambiguities
+- Checklist: 20 checks
+- 20 structured test cases
+- Six defect reports
+- Game economy, queues, parking, NPC and reward mechanics
 
-### Key focus areas
-- Parking & queue mechanics
-- Cash desk / NPC flow
-- Economy (income, upgrades, offline rewards)
-- Rewarded ads & helicopter
-- Core game loop
+Historical assignment; current build and reported defects have not been re-tested.
 
-### Environment
-- Platform: Android
-- Testing type: Manual + Exploratory
-  
-### Notes
-All game-specific names and assets have been anonymized.
+## Files
+- [GDD review](./01-gdd-review.md)
+- [Checklist](./02-checklist.md)
+- [Test cases](./03-test-cases.md)
+- [Defect reports](./04-bug-reports.md)
